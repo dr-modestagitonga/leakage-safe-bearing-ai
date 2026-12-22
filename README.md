@@ -75,7 +75,7 @@ To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CI
 
 ## Related paper
 
-M. Gitonga, "Rolling-bearing fault diagnosis on bearings never seen in training: envelope-order features, leakage-safe evaluation and bearing-level conformal prediction," preprint, December 2026. [Read the PDF](paper/Gitonga_2026_Bearing_Diagnosis_AI.pdf).
+M. Gitonga, "Rolling-bearing fault diagnosis on bearings never seen in training: envelope-order features, leakage-safe evaluation and bearing-level conformal prediction," preprint, December 2026. DOI: [10.6084/m9.figshare.35466766](https://doi.org/10.6084/m9.figshare.35466766). [Read the PDF](paper/Gitonga_2026_Bearing_Diagnosis_AI.pdf).
 
 The preprint has not been peer reviewed. It is shared under CC BY 4.0; the code in this repository keeps its own licence. The paper's own simulation and analysis scripts are not in this repository.
 
