@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leakage-safe-bearing-ai"
+version = "1.0.0"
+description = "Testing whether AI bearing diagnosis still works on bearings it has never seen"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Modesta Gitonga" }]
+keywords = ["machine-learning", "data-leakage", "bearing-fault-diagnosis", "neural-network", "reproducible-research", "condition-monitoring", "python"]
+dependencies = ["numpy>=1.24", "scipy>=1.11", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "matplotlib>=3.8"]
+
+[project.urls]
+Repository = "https://github.com/dr-modestagitonga/leakage-safe-bearing-ai"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+py-modules = ["leakage_safe_ai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
