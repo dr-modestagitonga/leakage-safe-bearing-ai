@@ -96,13 +96,15 @@ def evaluate(features, data: Dataset, make_model, split: str, folds: int = 4, se
         splitter = StratifiedGroupKFold(folds, shuffle=True, random_state=seed)
     else:
         raise ValueError('split must be "window" or "bearing"')
+    # Numbered classes: some scikit-learn versions cannot stop a network early on text labels.
+    labels = np.unique(data.fault, return_inverse=True)[1]
     scores = []
     groups = data.bearing if split == "bearing" else None
-    for train, test in splitter.split(features, data.fault, groups):
+    for train, test in splitter.split(features, labels, groups):
         if split == "bearing" and shared_bearings(data.bearing[train], data.bearing[test]):
             raise RuntimeError("a bearing appears on both sides of the split")
-        model = make_model(seed).fit(features[train], data.fault[train])
-        scores.append(balanced_accuracy_score(data.fault[test], model.predict(features[test])))
+        model = make_model(seed).fit(features[train], labels[train])
+        scores.append(balanced_accuracy_score(labels[test], model.predict(features[test])))
     return np.array(scores)
 
 
