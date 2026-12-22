@@ -71,3 +71,11 @@ This project relates to my MSc, where complete bearings were held out of develop
 Code, tests and documentation were prepared with help from Claude, an AI assistant by Anthropic. The author is responsible for the work.
 
 To cite it, use the "Cite this repository" button on GitHub or [CITATION.cff](CITATION.cff). Released under the [MIT Licence](LICENSE).
+
+
+## Related paper
+
+M. Gitonga, "Rolling-bearing fault diagnosis on bearings never seen in training: envelope-order features, leakage-safe evaluation and bearing-level conformal prediction," preprint, December 2026. [Read the PDF](paper/Gitonga_2026_Bearing_Diagnosis_AI.pdf).
+
+The preprint has not been peer reviewed. It is shared under CC BY 4.0; the code in this repository keeps its own licence. The paper's own simulation and analysis scripts are not in this repository.
+
