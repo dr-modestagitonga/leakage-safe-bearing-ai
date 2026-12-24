@@ -66,7 +66,7 @@ This project relates to my MSc, where complete bearings were held out of develop
 ## Author
 
 **Dr. Modesta Gitonga**, Senior Lecturer in Mechanical Engineering, JKUAT, Kenya
-[ORCID](https://orcid.org/0009-0000-1687-0674) · [GitHub](https://github.com/dr-modestagitonga) · [LinkedIn](https://www.linkedin.com/in/dr-modesta-nkatha-b49b52457/)
+[ORCID](https://orcid.org/0009-0000-1687-0674) · [GitHub](https://github.com/dr-modestagitonga)
 
 Code, tests and documentation were prepared with help from Claude, an AI assistant by Anthropic. The author is responsible for the work.
 
